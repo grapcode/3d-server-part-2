@@ -55,7 +55,7 @@ async function run() {
   try {
     // await client.connect();
 
-    //  🔰To get data from the server --> start
+    //  🔰 ( Database & Collection ) To get data from the server --> start
     const db = client.db('model-db');
     const modelCollection = db.collection('models');
     const downloadCollection = db.collection('downloads');
@@ -63,7 +63,7 @@ async function run() {
     // find -----> get all data
     // findOne ---> get single data
 
-    //  🔰To get & find data from the server --> start
+    //  🔰To get & find data from the server(mongodb) --> start
     app.get('/models', async (req, res) => {
       const result = await modelCollection.find().toArray();
       res.send(result);
